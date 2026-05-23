@@ -1,0 +1,35 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Secrets & Configurations
+.env
+
+# Database Storage (Local SQLite files)
+data/*.db
+data/*.db-journal
+data/*.db-shm
+data/*.db-wal
+
+# Dynamic Security Reports (Exclude generated outputs, preserve report templates or folder structure)
+reports/*.csv
+reports/*.json
+reports/latest_criticals.md
+reports/critical_report.md
+reports/weekly.csv
+reports/weekly_report.csv
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
