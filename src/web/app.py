@@ -14,7 +14,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 app = Flask(__name__)
-app.secret_key = "cve_aggregator_secret_key_change_me_in_production"
+app.secret_key = os.environ.get("FLASK_SECRET_KEY", os.urandom(24))
 
 # Initialize scheduler
 scheduler = BackgroundScheduler()
